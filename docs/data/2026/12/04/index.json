@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "date": "2026-12-04",
-  "generated_at": "2026-12-05T00:58:36+09:00",
+  "generated_at": "2026-12-06T01:22:44+09:00",
   "article_count": 99,
-  "modified_count": 0,
+  "modified_count": 1,
   "relevance_counts": {
     "critical": 0,
     "important": 1,
@@ -79,27 +79,30 @@
       "summary_source": "list_lead",
       "ministry": "외교부",
       "approved_at": "2026-12-04T21:14:04+09:00",
-      "modified_at": null,
+      "modified_at": "2026-12-06T01:23:09+09:00",
       "publish_date": "2026-12-04",
-      "contents_status": "I",
-      "modify_id": 1,
-      "is_modified": false,
+      "contents_status": "U",
+      "modify_id": 2,
+      "is_modified": true,
       "original_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792417",
       "ip_relevance": {
         "level": "unrelated",
         "label": "관계없음",
         "score": 1,
-        "confidence": 0.91,
-        "reason": "AI·정보화·보안 또는 지식재산처 업무와 연결되는 실질적 신호가 확인되지 않았습니다.",
+        "confidence": 1.0,
+        "reason": "재외공관장회의를 통한 문화·공공외교 사례 공유 및 토의에 관한 내용으로, 지식재산처의 정보시스템, AI 사업, 보안 등과 직접적인 연관성이나 구체적인 시행 조치가 없음.",
         "signals": [
-          "구축",
-          "회의"
+          "재외공관장회의",
+          "문화·공공외교",
+          "K-컬처 확산",
+          "사례 공유",
+          "민관 협력"
         ],
         "recommended_action": "제외",
-        "method": "rules",
-        "model": null,
+        "method": "gemini-api",
+        "model": "google/gemini-3.1-flash-lite",
         "prompt_version": "ip-office-relevance-v1.2",
-        "classified_at": "2026-12-05T00:59:30+09:00"
+        "classified_at": "2026-12-06T01:23:32+09:00"
       }
     },
     {

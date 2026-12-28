@@ -7,8 +7,8 @@
   "relevance_counts": {
     "critical": 0,
     "important": 5,
-    "normal": 14,
-    "unrelated": 120,
+    "normal": 15,
+    "unrelated": 119,
     "unclassified": 0
   },
   "classified_count": 139,
@@ -3016,21 +3016,22 @@
       "is_modified": true,
       "original_url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795521",
       "ip_relevance": {
-        "level": "unrelated",
-        "label": "관계없음",
-        "score": 1,
-        "confidence": 0.99,
-        "reason": "방위사업청의 해군 P-3C 해상초계기 통신체계 현대화 및 무전기 체계개발사업 계약 체결 건으로, 지식재산처의 업무 및 AI·정보화·보안 분야와 직접적인 관련이 없습니다.",
+        "level": "normal",
+        "label": "보통",
+        "score": 2,
+        "confidence": 0.95,
+        "reason": "방위사업청의 특정 무기체계(P-3C) 통신체계 현대화 사업으로, 정보시스템 구축 및 고도화와 관련이 있으나 지식재산처의 업무와 직접적인 연관성이 낮아 normal로 판정함.",
         "signals": [
-          "방위사업청",
-          "P-3C 해상초계기 통신체계 현대화",
-          "체계개발사업 계약 체결"
+          "통신체계 현대화",
+          "체계개발사업 계약 체결",
+          "전술데이터링크",
+          "정보시스템 고도화"
         ],
-        "recommended_action": "제외",
+        "recommended_action": "참고",
         "method": "gemini-api",
-        "model": "google/gemini-3.5-flash-lite",
+        "model": "google/gemini-3.1-flash-lite",
         "prompt_version": "ip-office-relevance-v1.2",
-        "classified_at": "2026-12-28T18:56:17+09:00"
+        "classified_at": "2026-12-29T02:45:42+09:00"
       }
     },
     {
